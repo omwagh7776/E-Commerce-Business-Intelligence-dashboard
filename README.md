@@ -46,7 +46,7 @@ This project analyzes sales performance, products, customers, sellers, and geogr
 4. Use filters and slicers to analyze the data.
 
 ## 👨‍💻 Author
-Abhishek Jagtap
+OM WAGH
 
 ## ⭐ Project Status
 Completed / In Progress
