@@ -49,4 +49,4 @@ This project analyzes sales performance, products, customers, sellers, and geogr
 OM WAGH
 
 ## ⭐ Project Status
-Completed / In Progress
+Completed.
